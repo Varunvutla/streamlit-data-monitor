@@ -2,7 +2,6 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 from db.models import Base, DataEntry
 
-# ✅ Direct DB config (works locally + cloud)
 DATABASE_URL = "sqlite:///./data.db"
 
 engine = create_engine(DATABASE_URL, echo=False)
